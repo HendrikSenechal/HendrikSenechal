@@ -4,7 +4,6 @@
 
 <br />
 <br />
-<br />
 
 <img src="assets/section-portfolio.svg" width="100%" alt="Portfolio" />
 
@@ -14,7 +13,6 @@
   <a href="https://www.hsstudio.be/en/blog"><img src="assets/tile-blog.svg" width="32%" alt="Blog" /></a>
 </p>
 
-<br />
 <br />
 <br />
 
@@ -29,7 +27,6 @@ As an Applied Computer Science student, I develop not only visual work but also 
 <br clear="right" />
 <br />
 <br />
-<br />
 
 <img src="assets/section-websites.svg" width="100%" alt="Websites & apps" />
 
@@ -42,7 +39,6 @@ As an Applied Computer Science student, I develop not only visual work but also 
 
 <img src="assets/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Vite, NestJS, MySQL, Java, Spring Boot" />
 
-<br />
 <br />
 <br />
 
