@@ -3,7 +3,6 @@
 </a>
 
 <br />
-<br />
 
 <img src="assets/section-portfolio.svg" width="100%" alt="Portfolio" />
 
@@ -13,7 +12,6 @@
   <a href="https://www.hsstudio.be/en/blog"><img src="assets/tile-blog.svg" width="32%" alt="Blog" /></a>
 </p>
 
-<br />
 <br />
 
 <img src="assets/portrait.svg" align="right" width="280" alt="Polaroid of Hendrik with his camera" />
@@ -25,7 +23,6 @@ I'm Hendrik, a photographer from Ghent. With more than six years of experience i
 As an Applied Computer Science student, I develop not only visual work but also the digital solutions behind it. From graphic design and event photography to thoughtful development, always with an eye for detail. Let’s create something special together!
 
 <br clear="right" />
-<br />
 <br />
 
 <img src="assets/section-websites.svg" width="100%" alt="Websites & apps" />
@@ -39,7 +36,6 @@ As an Applied Computer Science student, I develop not only visual work but also 
 
 <img src="assets/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Vite, NestJS, MySQL, Java, Spring Boot" />
 
-<br />
 <br />
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact" />
