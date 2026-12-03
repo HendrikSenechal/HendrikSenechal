@@ -5,16 +5,6 @@
 <br />
 <br />
 
-<img src="assets/section-portfolio.svg" width="100%" alt="Portfolio" />
-
-<p align="center">
-  <a href="https://www.hsstudio.be/en/foto/event"><img src="assets/tile-photo.svg" width="32%" alt="Photo portfolio" /></a>
-  <a href="https://www.hsstudio.be/en/video"><img src="assets/tile-video.svg" width="32%" alt="Video productions" /></a>
-  <a href="https://www.hsstudio.be/en/blog"><img src="assets/tile-blog.svg" width="32%" alt="Blog" /></a>
-</p>
-
-<br />
-
 <img src="assets/portrait.svg" align="right" width="280" alt="Polaroid of Hendrik with his camera" />
 
 <img src="assets/section-about.svg" width="62%" alt="About me" />
@@ -24,14 +14,21 @@ I'm Hendrik, a photographer from Ghent. With more than six years of experience i
 As an Applied Computer Science student, I develop not only visual work but also the digital solutions behind it. From graphic design and event photography to thoughtful development, always with an eye for detail. Let’s create something special together!
 
 <br clear="right" />
+
+<img src="assets/section-portfolio.svg" width="100%" alt="Portfolio" />
+
+<p align="center">
+  <a href="https://www.hsstudio.be/en/foto/event"><img src="assets/tile-photo.svg" width="25%" alt="Photo portfolio" /></a><a href="https://www.hsstudio.be/en/video"><img src="assets/tile-video.svg" width="25%" alt="Video productions" /></a><a href="https://www.hsstudio.be/en/blog"><img src="assets/tile-blog.svg" width="25%" alt="Blog" /></a><a href="https://www.hsstudio.be/en/design-web"><img src="assets/tile-design.svg" width="25%" alt="Design and web" /></a>
+</p>
+
 <br />
 
 <img src="assets/section-websites.svg" width="100%" alt="Websites & apps" />
 
 <div align="center">
-  <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-hsstudio.svg" width="49%" alt="HS Studio (live)" /></a>
-  <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-mirco.svg" width="49%" alt="Mirco Photo (live)" /></a>
-  <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-snap.svg" width="49%" alt="Snap (in use)" /></a>
+  <a href="https://www.hsstudio.be/en"><img src="assets/project-hsstudio.svg" width="49%" alt="HS Studio (live)" /></a>
+  <a href="https://mircophoto.com"><img src="assets/project-mirco.svg" width="49%" alt="Mirco Photo (live)" /></a>
+  <a href="https://app.mircophoto.com/nl/login"><img src="assets/project-snap.svg" width="49%" alt="Snap (in use)" /></a>
   <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-ai.svg" width="49%" alt="AI photo selection (in progress)" /></a>
   <br />
   <img src="assets/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Vite, NestJS, MySQL, Java, Spring Boot" />
