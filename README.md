@@ -3,6 +3,7 @@
 </a>
 
 <br />
+<br />
 
 <img src="assets/section-portfolio.svg" width="100%" alt="Portfolio" />
 
@@ -27,24 +28,20 @@ As an Applied Computer Science student, I develop not only visual work but also 
 
 <img src="assets/section-websites.svg" width="100%" alt="Websites & apps" />
 
-<p align="center">
+<div align="center">
   <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-hsstudio.svg" width="49%" alt="HS Studio (live)" /></a>
   <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-mirco.svg" width="49%" alt="Mirco Photo (live)" /></a>
   <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-snap.svg" width="49%" alt="Snap (in use)" /></a>
   <a href="https://www.hsstudio.be/en/design-web"><img src="assets/project-ai.svg" width="49%" alt="AI photo selection (in progress)" /></a>
-</p>
-
-<img src="assets/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Vite, NestJS, MySQL, Java, Spring Boot" />
+  <br />
+  <img src="assets/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Vite, NestJS, MySQL, Java, Spring Boot" />
+</div>
 
 <br />
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact" />
 
-<a href="mailto:info@hsstudio.be"><img src="assets/contact.svg" width="100%" alt="Say hello. Mail info@hsstudio.be, phone +32 478 68 30 11, web hsstudio.be, region Ghent and East Flanders" /></a>
-
-<br />
-<br />
-
-<p align="center">
-  <a href="https://www.instagram.com/hendriksenechal/"><img src="assets/social-instagram.svg" height="28" alt="Instagram" /></a>&nbsp;<a href="https://www.linkedin.com/in/hendrik-senechal/"><img src="assets/social-linkedin.svg" height="28" alt="LinkedIn" /></a>&nbsp;<a href="https://www.facebook.com/hsstudiogent"><img src="assets/social-facebook.svg" height="28" alt="Facebook" /></a>&nbsp;<a href="https://wa.me/32478683011"><img src="assets/social-whatsapp.svg" height="28" alt="WhatsApp" /></a>
-</p>
+<div align="center">
+  <a href="mailto:info@hsstudio.be"><img src="assets/contact.svg" width="100%" alt="Say hello. Mail info@hsstudio.be, phone +32 478 68 30 11, web hsstudio.be, region Ghent and East Flanders" /></a><br />
+    <a href="https://www.instagram.com/hendriksenechal/"><img src="assets/social-instagram.svg" height="28" alt="Instagram" /></a>&nbsp;<a href="https://www.linkedin.com/in/hendrik-senechal/"><img src="assets/social-linkedin.svg" height="28" alt="LinkedIn" /></a>&nbsp;<a href="https://www.facebook.com/hsstudiogent"><img src="assets/social-facebook.svg" height="28" alt="Facebook" /></a>&nbsp;<a href="https://wa.me/32478683011"><img src="assets/social-whatsapp.svg" height="28" alt="WhatsApp" /></a>
+</div>
